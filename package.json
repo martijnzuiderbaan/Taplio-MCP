@@ -1,0 +1,30 @@
+{
+  "name": "taplio-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "mcp": "tsx apps/mcp-server/src/index.ts",
+    "login": "tsx scripts/login.ts",
+    "inspect-network": "tsx scripts/inspect-network.ts",
+    "validate-session": "tsx scripts/validate-session.ts",
+    "smoke-test": "tsx scripts/smoke-test.ts",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
